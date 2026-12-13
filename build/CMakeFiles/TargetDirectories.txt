@@ -1,0 +1,7 @@
+C:/Users/prana/OneDrive/Desktop/Archipelago/build/CMakeFiles/thirdparty.dir
+C:/Users/prana/OneDrive/Desktop/Archipelago/build/CMakeFiles/Archipelago.dir
+C:/Users/prana/OneDrive/Desktop/Archipelago/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/prana/OneDrive/Desktop/Archipelago/build/CMakeFiles/ZERO_CHECK.dir
+C:/Users/prana/OneDrive/Desktop/Archipelago/build/external/glfw/CMakeFiles/ALL_BUILD.dir
+C:/Users/prana/OneDrive/Desktop/Archipelago/build/external/glfw/src/CMakeFiles/glfw.dir
+C:/Users/prana/OneDrive/Desktop/Archipelago/build/external/glfw/src/CMakeFiles/update_mappings.dir

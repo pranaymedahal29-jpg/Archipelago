@@ -1,0 +1,10 @@
+^C:\USERS\PRANA\ONEDRIVE\DESKTOP\ARCHIPELAGO\BUILD\CMAKEFILES\196AB617CB2C5371D0FC238349DA5A95\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/prana/OneDrive/Desktop/Archipelago -BC:/Users/prana/OneDrive/Desktop/Archipelago/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/prana/OneDrive/Desktop/Archipelago/build/Archipelago.slnx
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

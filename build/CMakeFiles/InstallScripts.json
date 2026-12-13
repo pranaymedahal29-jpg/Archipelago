@@ -1,0 +1,9 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/prana/OneDrive/Desktop/Archipelago/build/cmake_install.cmake",
+		"C:/Users/prana/OneDrive/Desktop/Archipelago/build/external/glfw/cmake_install.cmake",
+		"C:/Users/prana/OneDrive/Desktop/Archipelago/build/external/glfw/src/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
